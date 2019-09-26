@@ -78,7 +78,7 @@ so on. If it needs a flower then you will need to figure out what kind of
 flower that bee needs and place it on the ground nearby. In many cases this
 will just be the red/yellow flower, but some need the bookshelf, lily pad, etc.
 
-Once the environment is set up your queen will begin cycling through its
+Once the environment is set up your queen will begin running through its
 lifecycle. When the queen dies you should be left with some materials, drones,
 and one princess. If you have an Ignoble queen you will eventually
 not get a princess.
