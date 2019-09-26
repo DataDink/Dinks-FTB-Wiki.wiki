@@ -18,7 +18,7 @@ to the bee you want.
     * Chests: Make lots of small-capacity chests to organize many small-quantity items
 * Have a Trash Can or some method of easy disposal for multitudes of useless stuff
 
-**Starter Kit:**
+**Make This Stuff**
 
 * Carpenter
 * Centrifuge
