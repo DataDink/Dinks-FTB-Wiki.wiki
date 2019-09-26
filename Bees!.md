@@ -104,8 +104,8 @@ really care about is that you are always working with "Pristine Stock" princesse
 * Purifying Phase: The bee you end up with from the Mutatron will be a purebred.
 However, some of these species take some time to create and doing that over and
 over again would suck. Another way to get a second princess of an existing 
-species is to cross-breed the purebred drones with another 
-queen. The resulting princess may or may not end up being the drone's species
+species is to cross-breed the purebred drones with a different 
+princess. The resulting queen may or may not end up being the drone's species
 but in any case will not be a purebred. This means that the lifecycle could
 still mutate back to another species randomly at some point. So for this phase
 you want to keep breeding the queen/princess with the purebred drones from your
