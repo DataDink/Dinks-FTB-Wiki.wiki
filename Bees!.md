@@ -15,8 +15,8 @@ to the bee you want.
 * It will be nice to have a decent stock/supply of "mundane" bees
 * Build isolated storage. 
     * If you have an ME, or Corporea system, build another smaller one.
-    * Chests: Make lots of small-capacity chests to organize many small-quantity items
-* Have a Trash Can or some method of easy disposal for multitudes of useless stuff
+    * Chests: Make lots of small-capacity chests to organize many small-quantity bees
+* Have a Trash Can or some method of easy disposal for multitudes of useless bees
 
 **Make This Stuff**
 
