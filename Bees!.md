@@ -104,7 +104,7 @@ really care about is that you are always working with "Pristine Stock" princesse
 * Purifying Phase: The bee you end up with from the Mutatron will be a purebred.
 However, some of these species take some time to create and doing that over and
 over again would suck. Another way to get a second princess of an existing 
-species of bee you can cross-breed one of the purebred drones with another 
+species is to cross-breed the purebred drones with another 
 queen. The resulting princess may or may not end up being the drone's species
 but in any case will not be a purebred. This means that the lifecycle could
 still mutate back to another species randomly at some point. So for this phase
@@ -122,8 +122,8 @@ of these methods (unless it's a mundane bee) will be using the Mutatron. That
 will tell you which two species can mutate to the bee you want.
 
 You will typically need to branch down through a chain of mutations. I just start
-from the bee I want and click through until I have the bees I need or find a
-mundane bee that I need to go find.
+from the bee I want and click through until the required bees are ones that I have 
+or they are mundane bees that I need to go find.
 
 **Production Bees**
 
@@ -146,7 +146,7 @@ to barrels or something similar to build a nice stock of stuff.
 **Identifying Purebreds**
 
 You can identify a purebred queen when it starts producing purebred drones that
-start all stacking. Additionally you can use a Bee-alyzer to get more specific
+all start to stack. Additionally you can use a Bee-alyzer to get more specific
 information about a bee. You will need to use a drop of honey which you can get
 by running some of the honey combs you get from your bees through the
 centrifuge.
