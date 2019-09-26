@@ -38,7 +38,7 @@ to the bee you want.
 **Setup**
 
 Layout the Carpenter, Centrifuge, Mutagen Producer, Advanced Mutatron, 
-and Industrial Apiary and wire them up to power. Install the Lifespan Update as
+and Industrial Apiary and wire them up to power. Install the Lifespan Upgrade as
 a stack of 4 in one of the upgrade slots in the Industrial Apiary. Put a chest
 nearby and put the rest of the Upgrades in there for later use. 
 
