@@ -57,7 +57,7 @@ There are two classes of bees:
 
 The cycle of life for bees is this:
 * Princess + Drone = Queen
-* Queen = materials, princess(es) and drone(s)
+* Queen + time/death = materials, princess and drone(s)
 
 The goal is to mutate bees to the species you want by pairing princesses with
 drones of different species that trigger specific mutations. There will typically
@@ -73,7 +73,7 @@ Start by placing a queen into the top-left slot of the Industrial Apiary. Each
 queen will need a specific environment and "flower" in order to operate. The
 Industrial Apiary will give you an error in the upper-right corner of the UI
 to let you know what it needs. If it needs sunlight add the Light Upgrade. If
-the weather is to dry/hot or cold/wet add the Plains Emulation Upgrade - And
+the weather is too dry/hot or cold/wet add the Plains Emulation Upgrade - And
 so on. If it needs a flower then you will need to figure out what kind of 
 flower that bee needs and place it on the ground nearby. In many cases this
 will just be the red/yellow flower, but some need the bookshelf, lily pad, etc.
@@ -110,6 +110,20 @@ but in any case will not be a purebred. This means that the lifecycle could
 still mutate back to another species randomly at some point. So for this phase
 you want to keep breeding the queen/princess with the purebred drones from your
 original bloodline until that queen/princess becomes a purebred itself. 
+
+**Finding Your Bee**
+
+The easiest way I know to find the chain of mutations you need is to first find
+which bee produces the thing you want in NEI (open your inventory and search
+items to the right).
+
+Clicking on the bee you want will show you various ways to make that bee. One 
+of these methods (unless it's a mundane bee) will be using the Mutatron. That
+will tell you which two species can mutate to the bee you want.
+
+You will typically need to branch down through a chain of mutations. I just start
+from the bee I want and click through until I have the bees I need or find a
+mundane bee that I need to go find.
 
 **Production Bees**
 
