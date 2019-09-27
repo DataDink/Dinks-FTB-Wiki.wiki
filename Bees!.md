@@ -145,8 +145,8 @@ to barrels or something similar to build a nice stock of stuff.
 
 **Identifying Purebreds**
 
-You can identify a purebred queen when it starts producing purebred drones that
-all start to stack. Additionally you can use a Bee-alyzer to get more specific
+You can identify a purebred queen when it and its drones start to stack with
+other purebreds. Additionally you can use a Bee-alyzer to get more specific
 information about a bee. You will need to use a drop of honey which you can get
 by running some of the honey combs you get from your bees through the
 centrifuge.
